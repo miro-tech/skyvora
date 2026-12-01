@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": 1796142220,
+  "updated_at": 1796144055,
   "tier": 0,
   "region": "TM",
   "relayed": [
@@ -14,7 +14,7 @@
   ],
   "recommended": "fr-1",
   "config": {
-    "version": 1397,
+    "version": 1405,
     "probe": {
       "settle_ms": 1000,
       "timeout_ms": 15000,
@@ -290,8 +290,8 @@
       "_why_support": "Nov 20 2026 owner: ba kharide 20 yuan mahane az tose dahandehaye in vpn hemayat konid - support-the-developers wording. Undo: config.json.bak-support-1795142054"
     },
     "auto_order": [
-      "fr-1",
       "es-1",
+      "fr-1",
       "nl-1",
       "ca-1",
       "us-1",
@@ -308,8 +308,8 @@
       "gap_ms": 500
     },
     "auto_rotate": [
-      "fr-1",
-      "es-1"
+      "es-1",
+      "fr-1"
     ],
     "entry_per_server": true,
     "_mainbal_hold_until": 1792433851,
@@ -564,34 +564,33 @@
       "flag": "🇩🇪",
       "protocol": "vless-reality",
       "port": 2094,
-      "uuid": "161e8ffd-d5ae-4881-bf5c-e142f91ced9f",
+      "uuid": "c3b7abd1-05f0-4c5c-a49c-b589543df40a",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs",
       "short_id": "55986a94e2228791",
       "fingerprint": "chrome",
       "endpoints": [
-        "109.202.109.136",
-        "50.7.245.210",
-        "109.202.109.177",
+        "109.202.109.158",
         "109.202.102.7",
-        "109.202.109.155",
-        "109.202.109.154",
-        "134.19.190.119",
-        "109.202.109.208",
-        "109.202.109.193",
-        "134.19.190.111"
+        "109.202.109.177",
+        "50.7.245.210",
+        "109.202.109.250",
+        "109.202.109.167",
+        "109.202.109.238",
+        "109.202.109.239",
+        "109.202.109.190"
       ],
       "ports": [
         2094
       ],
       "tier": "free",
       "cdn": {
-        "host": "213.189.9.110",
+        "host": "83.98.176.68",
         "path": "/xvyv9xc2270",
         "port": 443,
         "ips": [
-          "213.189.9.110"
+          "83.98.176.68"
         ]
       },
       "relayed": true
@@ -603,34 +602,33 @@
       "flag": "🇩🇪",
       "protocol": "vless-reality",
       "port": 2094,
-      "uuid": "161e8ffd-d5ae-4881-bf5c-e142f91ced9f",
+      "uuid": "c3b7abd1-05f0-4c5c-a49c-b589543df40a",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs",
       "short_id": "55986a94e2228791",
       "fingerprint": "chrome",
       "endpoints": [
-        "109.202.109.136",
-        "50.7.245.210",
-        "109.202.109.177",
+        "109.202.109.158",
         "109.202.102.7",
-        "109.202.109.155",
-        "109.202.109.154",
-        "134.19.190.119",
-        "109.202.109.208",
-        "109.202.109.193",
-        "134.19.190.111"
+        "109.202.109.177",
+        "50.7.245.210",
+        "109.202.109.250",
+        "109.202.109.167",
+        "109.202.109.238",
+        "109.202.109.239",
+        "109.202.109.190"
       ],
       "ports": [
         2094
       ],
       "tier": "free",
       "cdn": {
-        "host": "213.189.9.110",
+        "host": "83.98.176.68",
         "path": "/xvyv9xc2270",
         "port": 443,
         "ips": [
-          "213.189.9.110"
+          "83.98.176.68"
         ]
       },
       "relayed": true
@@ -642,33 +640,32 @@
       "flag": "🇳🇱",
       "protocol": "vless-reality",
       "port": 2087,
-      "uuid": "feaae777-84f0-4f77-b648-1d70054db3bf",
+      "uuid": "e77f9627-15e9-4bce-9423-8fbc20e199b3",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "x3V7PB2__QEKcDuE5SgVoe0IgcbxdqOXXr0ai85s-C0",
       "short_id": "906609ffc9e8d9fe",
       "fingerprint": "chrome",
       "endpoints": [
-        "109.202.109.136",
-        "50.7.245.210",
+        "109.202.109.158",
+        "109.202.102.7",
         "109.202.109.177",
-        "109.202.109.206",
-        "109.202.109.219",
-        "109.202.109.134",
-        "134.19.190.116",
-        "109.202.109.161",
-        "109.202.109.201",
-        "109.202.109.208"
+        "50.7.245.210",
+        "109.202.109.167",
+        "109.202.109.250",
+        "109.202.109.190",
+        "109.202.109.172",
+        "109.202.109.171"
       ],
       "ports": [
         2087
       ],
       "cdn": {
-        "host": "213.189.9.110",
+        "host": "5.161.248.242",
         "path": "/9p624ojqjs3",
         "port": 443,
         "ips": [
-          "213.189.9.110"
+          "5.161.248.242"
         ]
       },
       "fast": true,
@@ -681,7 +678,7 @@
       "flag": "🇫🇷",
       "protocol": "vless-reality",
       "port": 443,
-      "uuid": "75831ff8-2e0e-43ae-9ab5-f43a8bc46908",
+      "uuid": "babaf251-8495-4ffb-bd8d-7289fa209d22",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
@@ -689,12 +686,12 @@
       "fingerprint": "chrome",
       "endpoints": [
         "50.7.245.210",
-        "50.7.245.211",
-        "50.7.245.206",
         "50.7.245.214",
+        "50.7.245.206",
+        "50.7.245.211",
+        "50.7.245.204",
         "198.16.113.222",
-        "50.7.245.212",
-        "50.7.245.204"
+        "50.7.245.212"
       ],
       "ports": [
         443,
@@ -718,33 +715,32 @@
       "flag": "🇺🇸",
       "protocol": "vless-reality",
       "port": 2088,
-      "uuid": "f8cce922-ce8e-4967-95c1-eb5bf8b46526",
+      "uuid": "4abf992c-98fc-442b-b3e9-2279a355b248",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
       "short_id": "66d62ef550107695",
       "fingerprint": "chrome",
       "endpoints": [
+        "109.202.102.7",
+        "109.202.109.158",
         "109.202.109.177",
-        "109.202.109.136",
         "50.7.245.210",
-        "109.202.109.132",
-        "109.202.109.220",
-        "109.202.109.199",
-        "109.202.109.216",
-        "109.202.109.137",
-        "109.202.109.223",
-        "109.202.109.133"
+        "109.202.109.167",
+        "109.202.109.250",
+        "109.202.109.172",
+        "109.202.109.239",
+        "109.202.109.241"
       ],
       "ports": [
         2088
       ],
       "cdn": {
-        "host": "83.98.176.68",
+        "host": "5.161.248.242",
         "path": "/kqdyeo2k4b1",
         "port": 443,
         "ips": [
-          "83.98.176.68"
+          "5.161.248.242"
         ]
       },
       "relayed": true
@@ -756,34 +752,33 @@
       "flag": "🇨🇦",
       "protocol": "vless-reality",
       "port": 2093,
-      "uuid": "c49614e9-b8e2-42b5-a23e-014e73cb2609",
+      "uuid": "41e97392-7c10-41f8-9ac0-94c5763691fd",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM",
       "short_id": "8a9725533854a7e8",
       "fingerprint": "chrome",
       "endpoints": [
-        "50.7.245.210",
-        "109.202.109.136",
+        "109.202.109.158",
+        "109.202.102.7",
         "109.202.109.177",
-        "109.202.109.134",
-        "109.202.109.223",
-        "109.202.109.206",
-        "109.202.109.133",
-        "109.202.109.149",
-        "109.202.109.144",
-        "109.202.109.158"
+        "50.7.245.210",
+        "109.202.109.250",
+        "109.202.109.167",
+        "109.202.109.190",
+        "109.202.109.238",
+        "109.202.109.239"
       ],
       "ports": [
         2093
       ],
       "tier": "free",
       "cdn": {
-        "host": "213.189.9.110",
+        "host": "5.161.248.242",
         "path": "/ia3bfj3q7dx",
         "port": 443,
         "ips": [
-          "213.189.9.110"
+          "5.161.248.242"
         ]
       },
       "relayed": true
@@ -795,23 +790,22 @@
       "flag": "🇸🇬",
       "protocol": "vless-reality",
       "port": 2089,
-      "uuid": "00496564-adfb-40b6-ac68-c7de96a91421",
+      "uuid": "14de6ea1-1a78-4dbe-bb10-742bf7fc90fb",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
       "short_id": "deccc6fac1ddb0ff",
       "fingerprint": "chrome",
       "endpoints": [
-        "109.202.109.136",
-        "50.7.245.210",
         "109.202.109.177",
-        "109.202.109.141",
-        "109.202.109.210",
-        "109.202.109.193",
-        "109.202.109.148",
-        "109.202.109.137",
-        "109.202.102.19",
-        "109.202.109.152"
+        "109.202.109.158",
+        "109.202.102.7",
+        "50.7.245.210",
+        "109.202.109.250",
+        "109.202.109.167",
+        "109.202.109.239",
+        "109.202.109.190",
+        "109.202.109.241"
       ],
       "ports": [
         2089
@@ -833,34 +827,33 @@
       "flag": "🇭🇰",
       "protocol": "vless-reality",
       "port": 2091,
-      "uuid": "af1c047c-7dfa-4a02-9a2b-ad1a36f63f7a",
+      "uuid": "ba64bf63-dcd3-403e-b7e8-f2d49c14f7ee",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k",
       "short_id": "08a4b1f473932632",
       "fingerprint": "chrome",
       "endpoints": [
-        "109.202.109.136",
-        "50.7.245.210",
+        "109.202.109.158",
+        "109.202.102.7",
         "109.202.109.177",
-        "109.202.109.155",
-        "109.202.109.131",
-        "109.202.102.5",
-        "109.202.109.201",
-        "109.202.109.133",
-        "109.202.109.216",
-        "109.202.109.214"
+        "50.7.245.210",
+        "109.202.109.167",
+        "109.202.109.250",
+        "109.202.109.171",
+        "109.202.109.241",
+        "109.202.109.239"
       ],
       "ports": [
         2091
       ],
       "tier": "free",
       "cdn": {
-        "host": "83.98.176.68",
+        "host": "213.189.9.110",
         "path": "/zmeadqv620k",
         "port": 443,
         "ips": [
-          "83.98.176.68"
+          "213.189.9.110"
         ]
       },
       "relayed": true
@@ -872,23 +865,22 @@
       "flag": "🇯🇵",
       "protocol": "vless-reality",
       "port": 2090,
-      "uuid": "b30b5a03-6a51-4b6a-b9f7-6b7ae6058856",
+      "uuid": "aa643f40-5cf9-4f0a-8057-c398fbc0fc0d",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk",
       "short_id": "bb472a184677af64",
       "fingerprint": "chrome",
       "endpoints": [
-        "109.202.109.136",
         "50.7.245.210",
+        "109.202.109.158",
+        "109.202.102.7",
         "109.202.109.177",
-        "109.202.109.144",
-        "134.19.190.111",
-        "109.202.109.131",
-        "109.202.109.199",
-        "109.202.109.196",
-        "109.202.109.220",
-        "109.202.109.223"
+        "109.202.109.250",
+        "109.202.109.167",
+        "109.202.109.190",
+        "109.202.109.172",
+        "109.202.109.171"
       ],
       "ports": [
         2090
@@ -911,7 +903,7 @@
       "flag": "🇪🇸",
       "protocol": "vless-reality",
       "port": 443,
-      "uuid": "a552f858-dde3-4db6-a2b3-265b0309285a",
+      "uuid": "3cb154ef-bbc5-41b0-b6e7-318f42177778",
       "flow": "xtls-rprx-vision",
       "sni": "www.apple.com",
       "public_key": "OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI",
@@ -919,6 +911,7 @@
       "fingerprint": "chrome",
       "endpoints": [
         "67.159.47.234",
+        "67.159.46.134",
         "67.159.46.131"
       ],
       "ports": [
@@ -928,11 +921,11 @@
       ],
       "tier": "free",
       "cdn": {
-        "host": "83.98.176.68",
+        "host": "5.161.248.242",
         "path": "/b1kvwoiiqyc",
         "port": 443,
         "ips": [
-          "83.98.176.68"
+          "5.161.248.242"
         ]
       }
     }
@@ -941,10 +934,10 @@
   "region_results": [
     {
       "country": "TM",
-      "request_url": "https://d.irhgiuj.live/sub/2a2fd40b4f429240933c078a43862344?d=26724fda-3587-450b-9af0-1d47e99e1cf3&v=52",
+      "request_url": "https://d.irhgiuj.live/sub/2a2fd40b4f429240933c078a43862344?d=1bf49688-4d0a-40d2-b65d-7152f8cc9b9d&v=52",
       "data": {
         "version": 1,
-        "updated_at": 1796142220,
+        "updated_at": 1796144055,
         "tier": 0,
         "region": "TM",
         "relayed": [
@@ -958,7 +951,7 @@
         ],
         "recommended": "fr-1",
         "config": {
-          "version": 1397,
+          "version": 1405,
           "probe": {
             "settle_ms": 1000,
             "timeout_ms": 15000,
@@ -1234,8 +1227,8 @@
             "_why_support": "Nov 20 2026 owner: ba kharide 20 yuan mahane az tose dahandehaye in vpn hemayat konid - support-the-developers wording. Undo: config.json.bak-support-1795142054"
           },
           "auto_order": [
-            "fr-1",
             "es-1",
+            "fr-1",
             "nl-1",
             "ca-1",
             "us-1",
@@ -1252,8 +1245,8 @@
             "gap_ms": 500
           },
           "auto_rotate": [
-            "fr-1",
-            "es-1"
+            "es-1",
+            "fr-1"
           ],
           "entry_per_server": true,
           "_mainbal_hold_until": 1792433851,
@@ -1508,34 +1501,33 @@
             "flag": "🇩🇪",
             "protocol": "vless-reality",
             "port": 2094,
-            "uuid": "161e8ffd-d5ae-4881-bf5c-e142f91ced9f",
+            "uuid": "c3b7abd1-05f0-4c5c-a49c-b589543df40a",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs",
             "short_id": "55986a94e2228791",
             "fingerprint": "chrome",
             "endpoints": [
-              "109.202.109.136",
-              "50.7.245.210",
-              "109.202.109.177",
+              "109.202.109.158",
               "109.202.102.7",
-              "109.202.109.155",
-              "109.202.109.154",
-              "134.19.190.119",
-              "109.202.109.208",
-              "109.202.109.193",
-              "134.19.190.111"
+              "109.202.109.177",
+              "50.7.245.210",
+              "109.202.109.250",
+              "109.202.109.167",
+              "109.202.109.238",
+              "109.202.109.239",
+              "109.202.109.190"
             ],
             "ports": [
               2094
             ],
             "tier": "free",
             "cdn": {
-              "host": "213.189.9.110",
+              "host": "83.98.176.68",
               "path": "/xvyv9xc2270",
               "port": 443,
               "ips": [
-                "213.189.9.110"
+                "83.98.176.68"
               ]
             },
             "relayed": true
@@ -1547,34 +1539,33 @@
             "flag": "🇩🇪",
             "protocol": "vless-reality",
             "port": 2094,
-            "uuid": "161e8ffd-d5ae-4881-bf5c-e142f91ced9f",
+            "uuid": "c3b7abd1-05f0-4c5c-a49c-b589543df40a",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs",
             "short_id": "55986a94e2228791",
             "fingerprint": "chrome",
             "endpoints": [
-              "109.202.109.136",
-              "50.7.245.210",
-              "109.202.109.177",
+              "109.202.109.158",
               "109.202.102.7",
-              "109.202.109.155",
-              "109.202.109.154",
-              "134.19.190.119",
-              "109.202.109.208",
-              "109.202.109.193",
-              "134.19.190.111"
+              "109.202.109.177",
+              "50.7.245.210",
+              "109.202.109.250",
+              "109.202.109.167",
+              "109.202.109.238",
+              "109.202.109.239",
+              "109.202.109.190"
             ],
             "ports": [
               2094
             ],
             "tier": "free",
             "cdn": {
-              "host": "213.189.9.110",
+              "host": "83.98.176.68",
               "path": "/xvyv9xc2270",
               "port": 443,
               "ips": [
-                "213.189.9.110"
+                "83.98.176.68"
               ]
             },
             "relayed": true
@@ -1586,33 +1577,32 @@
             "flag": "🇳🇱",
             "protocol": "vless-reality",
             "port": 2087,
-            "uuid": "feaae777-84f0-4f77-b648-1d70054db3bf",
+            "uuid": "e77f9627-15e9-4bce-9423-8fbc20e199b3",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "x3V7PB2__QEKcDuE5SgVoe0IgcbxdqOXXr0ai85s-C0",
             "short_id": "906609ffc9e8d9fe",
             "fingerprint": "chrome",
             "endpoints": [
-              "109.202.109.136",
-              "50.7.245.210",
+              "109.202.109.158",
+              "109.202.102.7",
               "109.202.109.177",
-              "109.202.109.206",
-              "109.202.109.219",
-              "109.202.109.134",
-              "134.19.190.116",
-              "109.202.109.161",
-              "109.202.109.201",
-              "109.202.109.208"
+              "50.7.245.210",
+              "109.202.109.167",
+              "109.202.109.250",
+              "109.202.109.190",
+              "109.202.109.172",
+              "109.202.109.171"
             ],
             "ports": [
               2087
             ],
             "cdn": {
-              "host": "213.189.9.110",
+              "host": "5.161.248.242",
               "path": "/9p624ojqjs3",
               "port": 443,
               "ips": [
-                "213.189.9.110"
+                "5.161.248.242"
               ]
             },
             "fast": true,
@@ -1625,7 +1615,7 @@
             "flag": "🇫🇷",
             "protocol": "vless-reality",
             "port": 443,
-            "uuid": "75831ff8-2e0e-43ae-9ab5-f43a8bc46908",
+            "uuid": "babaf251-8495-4ffb-bd8d-7289fa209d22",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
@@ -1633,12 +1623,12 @@
             "fingerprint": "chrome",
             "endpoints": [
               "50.7.245.210",
-              "50.7.245.211",
-              "50.7.245.206",
               "50.7.245.214",
+              "50.7.245.206",
+              "50.7.245.211",
+              "50.7.245.204",
               "198.16.113.222",
-              "50.7.245.212",
-              "50.7.245.204"
+              "50.7.245.212"
             ],
             "ports": [
               443,
@@ -1662,33 +1652,32 @@
             "flag": "🇺🇸",
             "protocol": "vless-reality",
             "port": 2088,
-            "uuid": "f8cce922-ce8e-4967-95c1-eb5bf8b46526",
+            "uuid": "4abf992c-98fc-442b-b3e9-2279a355b248",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
             "short_id": "66d62ef550107695",
             "fingerprint": "chrome",
             "endpoints": [
+              "109.202.102.7",
+              "109.202.109.158",
               "109.202.109.177",
-              "109.202.109.136",
               "50.7.245.210",
-              "109.202.109.132",
-              "109.202.109.220",
-              "109.202.109.199",
-              "109.202.109.216",
-              "109.202.109.137",
-              "109.202.109.223",
-              "109.202.109.133"
+              "109.202.109.167",
+              "109.202.109.250",
+              "109.202.109.172",
+              "109.202.109.239",
+              "109.202.109.241"
             ],
             "ports": [
               2088
             ],
             "cdn": {
-              "host": "83.98.176.68",
+              "host": "5.161.248.242",
               "path": "/kqdyeo2k4b1",
               "port": 443,
               "ips": [
-                "83.98.176.68"
+                "5.161.248.242"
               ]
             },
             "relayed": true
@@ -1700,34 +1689,33 @@
             "flag": "🇨🇦",
             "protocol": "vless-reality",
             "port": 2093,
-            "uuid": "c49614e9-b8e2-42b5-a23e-014e73cb2609",
+            "uuid": "41e97392-7c10-41f8-9ac0-94c5763691fd",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM",
             "short_id": "8a9725533854a7e8",
             "fingerprint": "chrome",
             "endpoints": [
-              "50.7.245.210",
-              "109.202.109.136",
+              "109.202.109.158",
+              "109.202.102.7",
               "109.202.109.177",
-              "109.202.109.134",
-              "109.202.109.223",
-              "109.202.109.206",
-              "109.202.109.133",
-              "109.202.109.149",
-              "109.202.109.144",
-              "109.202.109.158"
+              "50.7.245.210",
+              "109.202.109.250",
+              "109.202.109.167",
+              "109.202.109.190",
+              "109.202.109.238",
+              "109.202.109.239"
             ],
             "ports": [
               2093
             ],
             "tier": "free",
             "cdn": {
-              "host": "213.189.9.110",
+              "host": "5.161.248.242",
               "path": "/ia3bfj3q7dx",
               "port": 443,
               "ips": [
-                "213.189.9.110"
+                "5.161.248.242"
               ]
             },
             "relayed": true
@@ -1739,23 +1727,22 @@
             "flag": "🇸🇬",
             "protocol": "vless-reality",
             "port": 2089,
-            "uuid": "00496564-adfb-40b6-ac68-c7de96a91421",
+            "uuid": "14de6ea1-1a78-4dbe-bb10-742bf7fc90fb",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34",
             "short_id": "deccc6fac1ddb0ff",
             "fingerprint": "chrome",
             "endpoints": [
-              "109.202.109.136",
-              "50.7.245.210",
               "109.202.109.177",
-              "109.202.109.141",
-              "109.202.109.210",
-              "109.202.109.193",
-              "109.202.109.148",
-              "109.202.109.137",
-              "109.202.102.19",
-              "109.202.109.152"
+              "109.202.109.158",
+              "109.202.102.7",
+              "50.7.245.210",
+              "109.202.109.250",
+              "109.202.109.167",
+              "109.202.109.239",
+              "109.202.109.190",
+              "109.202.109.241"
             ],
             "ports": [
               2089
@@ -1777,34 +1764,33 @@
             "flag": "🇭🇰",
             "protocol": "vless-reality",
             "port": 2091,
-            "uuid": "af1c047c-7dfa-4a02-9a2b-ad1a36f63f7a",
+            "uuid": "ba64bf63-dcd3-403e-b7e8-f2d49c14f7ee",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k",
             "short_id": "08a4b1f473932632",
             "fingerprint": "chrome",
             "endpoints": [
-              "109.202.109.136",
-              "50.7.245.210",
+              "109.202.109.158",
+              "109.202.102.7",
               "109.202.109.177",
-              "109.202.109.155",
-              "109.202.109.131",
-              "109.202.102.5",
-              "109.202.109.201",
-              "109.202.109.133",
-              "109.202.109.216",
-              "109.202.109.214"
+              "50.7.245.210",
+              "109.202.109.167",
+              "109.202.109.250",
+              "109.202.109.171",
+              "109.202.109.241",
+              "109.202.109.239"
             ],
             "ports": [
               2091
             ],
             "tier": "free",
             "cdn": {
-              "host": "83.98.176.68",
+              "host": "213.189.9.110",
               "path": "/zmeadqv620k",
               "port": 443,
               "ips": [
-                "83.98.176.68"
+                "213.189.9.110"
               ]
             },
             "relayed": true
@@ -1816,23 +1802,22 @@
             "flag": "🇯🇵",
             "protocol": "vless-reality",
             "port": 2090,
-            "uuid": "b30b5a03-6a51-4b6a-b9f7-6b7ae6058856",
+            "uuid": "aa643f40-5cf9-4f0a-8057-c398fbc0fc0d",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk",
             "short_id": "bb472a184677af64",
             "fingerprint": "chrome",
             "endpoints": [
-              "109.202.109.136",
               "50.7.245.210",
+              "109.202.109.158",
+              "109.202.102.7",
               "109.202.109.177",
-              "109.202.109.144",
-              "134.19.190.111",
-              "109.202.109.131",
-              "109.202.109.199",
-              "109.202.109.196",
-              "109.202.109.220",
-              "109.202.109.223"
+              "109.202.109.250",
+              "109.202.109.167",
+              "109.202.109.190",
+              "109.202.109.172",
+              "109.202.109.171"
             ],
             "ports": [
               2090
@@ -1855,7 +1840,7 @@
             "flag": "🇪🇸",
             "protocol": "vless-reality",
             "port": 443,
-            "uuid": "a552f858-dde3-4db6-a2b3-265b0309285a",
+            "uuid": "3cb154ef-bbc5-41b0-b6e7-318f42177778",
             "flow": "xtls-rprx-vision",
             "sni": "www.apple.com",
             "public_key": "OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI",
@@ -1863,6 +1848,7 @@
             "fingerprint": "chrome",
             "endpoints": [
               "67.159.47.234",
+              "67.159.46.134",
               "67.159.46.131"
             ],
             "ports": [
@@ -1872,11 +1858,11 @@
             ],
             "tier": "free",
             "cdn": {
-              "host": "83.98.176.68",
+              "host": "5.161.248.242",
               "path": "/b1kvwoiiqyc",
               "port": 443,
               "ips": [
-                "83.98.176.68"
+                "5.161.248.242"
               ]
             }
           }
@@ -1887,9 +1873,9 @@
   "regions": {
     "TM": {
       "region": "TM",
-      "updated_at": 1796142220,
+      "updated_at": 1796144055,
       "servers": 10,
-      "request_url": "https://d.irhgiuj.live/sub/2a2fd40b4f429240933c078a43862344?d=26724fda-3587-450b-9af0-1d47e99e1cf3&v=52"
+      "request_url": "https://d.irhgiuj.live/sub/2a2fd40b4f429240933c078a43862344?d=1bf49688-4d0a-40d2-b65d-7152f8cc9b9d&v=52"
     }
   }
 }
